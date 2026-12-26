@@ -1,9 +1,51 @@
 {
   "kr": [
     {
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVMzUk03ZUtkdVJWbDU2QjZHR1Y0VjAtbEdZZW44d00wM29FRVg0eUh2Y2pqa0VocTQ0TnFhY1V0S2h1cWVJS2JyS0JPNnJpV1JscjctV2puNy1aNENBRFpYNjZ4cmZRRHFodkdLTmhjVkdlbVIxU3pBR1hybXlISmdocUF2TTVncFRRUnFWZ0tVMmk1SnozNXZQQ04zV3Ytd2FkYjZyTkNQaEFBUU9GQXEzTzZiZ3A3aTMxR0h2Qk41R1BxdDJYNm5NX3lpcTBZQ0pfODh3Q0F4YWxiQ1JlLU9GU19neWhPR3BUeW13?oc=5",
+      "title": "[격변 2026] 메모리가 지배한 1년…전자산업 수익지도 다시 썼다",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZ0lPQTlKazVUazRWTEtiY1BGcENBTWliRldVM2FTV2lNclRQekE0ODN6Z2R0akZZUUNneU83NVk0UmlUOF9mZDc0aFZLUVZjbU55TWZ3?oc=5",
+      "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+      "body": "",
+      "tag": "실적"
+    },
+    {
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
+      "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+      "body": "",
+      "tag": "기술"
+    },
+    {
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
+      "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+      "body": "",
+      "tag": "시장"
+    },
+    {
       "date": "12.24",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
-      "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVmFmV2g0cUNoT2trbzdUS19NZ3dlSUxLNV92U3A2c2hjTDVkaF9HdnVEUndQbjZvdEtQTmRmQ29XN3FZemFqYXBfSVdpNUFKZ0Y2QkgyZWVhbnc?oc=5",
+      "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+      "body": "",
+      "tag": "투자"
+    },
+    {
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JRkNYTno3NjZoWGRjUGZxY3lUZkNtM0FBcWx6SW9DTUhteFRiVnVfelg3bGwwX2NmQ1R2anh0R0MzNTNGbUdWOGZtLW5KOExDN0VtTlNjTlZOUQ?oc=5",
+      "title": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMFRrX3FWMmJRVURzYl85WjBnMmpsQnZBOV9CUFktOFFMUk11UGpYdEt6em04MHc2MkJoa0UwaDlaRjMySFo3dEk1RzNDeVR1OUxVbzk0MGdCcVhENC1haWsyYmNhc2FQanJwRkRzekg3ZjhlbXfSAWZBVV95cUxQcDAwaFVqcXFtUnRNS185MzBNYWdpeG5VOXdXcUJDSE1ncXpMdGVfUzctcXhSWjM1VExNbzFNcXNIQS1GdEgzNG1EYk9kUXl5cHhmT3VySHhDa1Y2aTV5ZjRqNGdQN0E?oc=5",
+      "title": "SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자",
       "body": "",
       "tag": "시장"
     },
@@ -13,6 +55,34 @@
       "title": "美 규제에 中 견제까지…엔비디아, 중국 AI 반도체 시장 잃을 위기",
       "body": "",
       "tag": "정책"
+    },
+    {
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVJhTHpMUEZ1YUVkTkFIakRCMFpoV1FXOHNxZjRsanJNbUU4cGhuZVJ3NXoyQzJ3OW9zVU5OUmZLWjk4dnhWMlBZV2luQVY2ZFRLZThqaHF0ZnZvcmV4YkcyaEVMaXpqYVRzVnVLcVpaX2FGUnpEbFlVM0d4U1hrV2ZIYw?oc=5",
+      "title": "시장 \"D램 내년부터 남아\" 업계 \"수년간 공급난\"",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.23",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tMlljRFlrdkgxY2x4aHdxQV85ZG54UFNxcUdmRVhwdXJpTjhOLWhQRmJkeUNvWWI0OEN3VkREM1IyNmRTdGlpYjdHazZWWEFIS1HSAVNBVV95cUxQdHBVT2RuY3JVVUJyUS05ZjlnYmZDMC1DMU5oVEVZYVFVV09WNzBkYW0xa3Fnd2JYM0hpMUZGQy1xNm5CQkNTNVZvLVRpdUZWVVRWRQ?oc=5",
+      "title": "트럼프 “반도체 시장 붕괴 중”…中 규제 칩법에 무역전쟁 경고",
+      "body": "",
+      "tag": "정책"
+    },
+    {
+      "date": "12.23",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wNEF1RnBaSzBua0dtVjlVWHUtYjY3ZTJ4alU3NjMxdU1CMks4QkNfLURub0JUbjJyVDVlTDlMUWhaY2V5MXNPQ3lBYw?oc=5",
+      "title": "\"HBM 다음은 메모리 파운드리\"⋯韓 반도체 새 사업모델 제언",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
+      "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손",
+      "body": "",
+      "tag": "시장"
     },
     {
       "date": "12.24",
@@ -37,24 +107,10 @@
     },
     {
       "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tMlljRFlrdkgxY2x4aHdxQV85ZG54UFNxcUdmRVhwdXJpTjhOLWhQRmJkeUNvWWI0OEN3VkREM1IyNmRTdGlpYjdHazZWWEFIS1HSAVNBVV95cUxQdHBVT2RuY3JVVUJyUS05ZjlnYmZDMC1DMU5oVEVZYVFVV09WNzBkYW0xa3Fnd2JYM0hpMUZGQy1xNm5CQkNTNVZvLVRpdUZWVVRWRQ?oc=5",
-      "title": "트럼프 “반도체 시장 붕괴 중”…中 규제 칩법에 무역전쟁 경고",
-      "body": "",
-      "tag": "정책"
-    },
-    {
-      "date": "12.23",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FV2JscDA2ZTRBdXlXdzZ6LTRqd2J3NEYyLUg2Smoxa3QtSjF2LWF3QjFkTEFnTWpUbGVSOWRmWXBlaTY2Yk94UHBzSzF6RFhFSFVkamNOa3JIZw?oc=5",
       "title": "삼성전자, 글로벌 전략회의 돌입…HBM 증산·비메모리 경쟁력 강화에 방점",
       "body": "",
       "tag": "경쟁"
-    },
-    {
-      "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wNEF1RnBaSzBua0dtVjlVWHUtYjY3ZTJ4alU3NjMxdU1CMks4QkNfLURub0JUbjJyVDVlTDlMUWhaY2V5MXNPQ3lBYw?oc=5",
-      "title": "\"HBM 다음은 메모리 파운드리\"⋯韓 반도체 새 사업모델 제언",
-      "body": "",
-      "tag": "시장"
     },
     {
       "date": "12.23",
@@ -74,13 +130,6 @@
       "date": "12.23",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeDQ0Z2FvV2JicFFuWDQzWFRQSmRibTdCLVZVb2dENlIyU3JDSUhycGVJZS13MDJQbnFISDJzek1pNlAwQkxxaTZ5WTR6ek1UaDhndS10S2VTR2pnX2NjMkV4Q3dJcVUtcDJHR19yZXA?oc=5",
       "title": "SK하이닉스, 여윳돈 13조원 AI·반도체에 굴린다(종합)",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWpJV2xsQUlYdGM0aEpYNWR4QXk4ekF2T1lMdUZPZ293SE9kWjQ4Zk9nOWg0cG50UlNRclZKMzRzdkN0R3B6aV9RYXB6ZVJfendpcWJkX1lGY3ZtSGJtRTYyR0l4bFdiZWxfME93ZWc0OExFNzNwREt4RWJFbXpKaA?oc=5",
-      "title": "[속보]SK하이닉스, 내년 AI·반도체 펀드에 13.4조원 출자",
       "body": "",
       "tag": "시장"
     },
@@ -125,55 +174,6 @@
       "title": "[아듀 2026] AI가 바꾼 메모리 시장…호황 속 증설 딜레마",
       "body": "",
       "tag": "시장"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOS1YtX2xMa0lCbDVYMlhac0JrTmNvSGpvX0xMeWozSjNnT29TMjEtQXVFTmtwRk11amJPQnlrV1JNMEUxNkd4Wmw4aVAtVlowLWZobFpoamt3VDVsendUYkFWSWNtRE9ScnpFcUJrSGVYNUlDMzJKa2E2ZHZJRmw4NjAzWEdXSWQ2eFNIdkNHaUl1WHRqYy1ZR0s3T253UnpaUkh5T3MtNHBkTXNEb1lpTjliZGo2WVJzRjBwVFBjN2xaOENXQlZNckZwSVBYWU1CbEhmc1dkUFJXckVyd2t1OU9uNGNBOVZxYk1CSHpaUmUzdjZiYWxZdVZLRVRBRDNQNFBoOG5oMUI2LXFrb0dpdUlWWW9tSUtGWl9hUHR6eGtMV1JKUHRqcXdjbnBUTUloUzl2bC13?oc=5",
-      "title": "SK하이닉스, HBM 점유율 1년 새 12%p 하락…내년 삼성전자에 출하량 1위 내주나",
-      "body": "",
-      "tag": "경쟁"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JNEVadWx2WXRXcnJDWElmT2dRM0M1MHpNMTFUQmZ3LTJ6YVRyNWE1Vm1sdS1ybjg3RmNsU05kMmJaaGZpdXZXWlVWSlZacGNsVUNQTXgzNWR4VmllUjFmZdIBeEFVX3lxTFBIcFVRbnMzcno3eFg0cEZGYktrc0tmcmtKMlljZ1VDNy1wOFBIOWlqbVF2dTBRWXVObVVPUnJEaHFUTTdWbUZDUVdISUpROEFnN1FYYmd6NG9DM0lXbkp2SDc0bFNPSnlkbzlyaTFFbGozdFdLTzFSdA?oc=5",
-      "title": "삼성전자, '역대급 영업익' 반도체부문 성과급 100% 책정…'적자' 모바일은 25%",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.21",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2QXlMOXBMd1FKRG41UzNLNS1oa3czUE5ubmVPZjVmMDV1UThZZHoybHFYUG1xZ2Fpa2JLNlJMdGNCZ29nX2p1dGMzWmxqNHdGVW9tTFlRMmhadWJNSUZjNDB4M3BnaWNsSGtsVGYwMnhCMzQ?oc=5",
-      "title": "대만 매체 \"TSMC가 '메모리 파운드리' 진출하면 AI 시장 지배력 강화에 유리\"",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.18",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSm5nWTZRd2ljT0JlUWsyS0RIdXRyaUhtUU95X01tQzZfb0dpQmtMbU15ZzZLSE1hdy1BNG9WNzloWlI0TGxZb0laaDNhVEhkZFZpTGZ0NXB0aEt5MzVTaVNiUzU2RmdMYkhiNEtOaWRMSHNzN2RzQUV3aFJOcjZLTW0xZw?oc=5",
-      "title": "“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체 애널리스트",
-      "body": "",
-      "tag": "실적"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVTdEUm5xanRHV052MEwtLWk4M3FOUVZzUlVDSnJmVWItNnB2djlhaTJQeTI5a2NjUTVKZTBva0xpQWV4X2ZCOTRjMmZ0LWtKYU82VmFZX2tBMmZyd0MwNXVuOVlYVkJUT3h4YlR6Q09ZNG9a?oc=5",
-      "title": "김정관 산업장관 “반도체 수요 견고…美 현지 분위기 시장 전망과 달라”",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5COTZXVndmbVVsd1g1amJmWTAtTHhkYzM1ZnNxV21SUGhleXlmYm44TWdXU0pBQ2otaHh0V3M5aE9Temh3NE5sQzFfYXQ3aG5DWWfSAVNBVV95cUxPcGY1ZElJTjB1ZDRnRWlmeWd0emgxNXpYbFVPSm12aFUxb1dxVThLdVpMNF9PMmRUXzBlWGN6TWl4MElkZXU0TjBlbWt1V3hYa1ZsMA?oc=5",
-      "title": "삼성전자, 반도체 협력사 가족까지 상생 확대…6만명에 영화 선물",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HUmFCSjlNVC02WnBMREdsaFM0dm4xTEhNSUE1eTJmSDF5Szhqb2ZQSDY3UzRDVXVHQnIxUGp5eERGaWs5RWpZMllzQW5CRGplcUE?oc=5",
-      "title": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사",
-      "body": "",
-      "tag": "시장"
     }
   ],
   "gl": [
@@ -185,37 +185,30 @@
       "tag": "시장"
     },
     {
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDJvVnBaV3hiVkpreVN1YXRxdU9CcXd5RHFWN1cwV3VnWkl6dVdLLTI4TGF2dnBkSzlmYWZDTEprUEcyLU9SMVNmS0F1c1hOUHlwQlg2bV9CVU5NaVdKVThvUU55SURiYkRTUEN4b1FUQ1o3ZW01T0hzam8xOWhSVGZFbXlDbmszLXI2MU9qSWZvQXRu?oc=5",
+      "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+      "body": "",
+      "tag": "시장"
+    },
+    {
       "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTQtU25ncmNlOXB3MHZDdG5FQzZyaWI0WjJwZEtkSUtERy1wZWpqcWZrZDJHUVRVMTBJc3NqR3lzcEN2YkpRYUt2QkhyQ3M2NnhmRGVXaTRjNzNqMHBxSUhoLVY3bzNwQy1abU9NWW4wTnVXS2cxZmJONU9yVzBBUmh1ME5EQUVhRFU3Q0NWQ1FWRFlMZzMwNXpGZHZrdXBNaWdpUVlreFlXVU41?oc=5",
-      "title": "Semiconductor valuations tumble below S&P 500 as Micron tops low P/E list (SMH)",
-      "body": "",
-      "tag": "경쟁"
-    },
-    {
-      "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlY4NWxDQ2lXajlkU3FUMVFYSW1WUlRiY1JvN2g1OU94cDRNUnlVU1ptdGFCZGZ6a0RQOVVBNlJ6QVE0UXliemE0N3NxSEtQdlBkVUFUcHNQU21pdHU3ZkF3Z0o3cjBoQnN1Mk5UU1JsbHRmTzF1RFl1MGVZci11RHRMNkJyQ2dqWThyNEh2Y1NQNDVsMmxlQmJLSGVka2p1RFppaXdSQ3lyQmPSAbABQVVfeXFMTzNNZVhBWlNrT1dPNXNxX0JHMlFUT0hHMHVaUkNIVVMxX09HeWtyWUctMTNKbjFHaHJWRVNSYVZJdzk1T1dEaGI0Q1k2R2F2Y1oyYy13eHpXY3RUMXhqXzRuZnExdkxBVjlyb3o2U3RBQWdrNlQ3OGpWdmNqSE9wNENqd09UQWdzVXRkVkMzb195YllZZmJYOWxQR3drM2ZEWjBRcEVOZGhVVkZhTk5HZW8?oc=5",
-      "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3FKUUsyZE5sWGZwM1VmMTljVFpXcWJrTU5YOWVUVG5MRk1kSENPUVNCd1hlbi1vSVY1bVJHekNlMjFzcmJPczhuOWsyZFczZ3FOdUVud0IxVU9DdGM0QkxkN0ZHZ29mZTM5cGpRVnp3cG9ReEk0RzJfaEFFT1VUbEJpOWFEQXdia2JXZFotaTlXdzAwU21BSNIBngFBVV95cUxPQmFrN2JaWTJWcXpuVGpWNGkzcWtDSGNTOFBUTnpzTGpncEdob2E3ZGNMc3B6NGxsYkVlVGtGd1VHTlFXcWhXa1NybUVHYkUxcnVtWC1iQWdFUHBIc2t0MldmVkhNWVRwTXNTNjhMQ19KVzZ5a0lJWXhwQzhIWm9KQnd6MWE1Q3JyWHc3d292MWhVSE9CVTFNakFmeDZBdw?oc=5",
+      "title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027",
       "body": "",
       "tag": "시장"
     },
     {
       "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5",
-      "title": "Chinese semiconductor body calls for countermeasures against US action",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblFOTUJiY2JkZUowMXFZZnNLTlFvdERYTm5OMmlKU1BDd0Z3azdyMWswTUFybjZmX2R0VTNwUF9OTnlMbGFfTW9OSkhlMGoxa1Jkamw4S2hKM3VfMk1fVTU4RGp1aXg2UlFMOWQ0b1M4RUlhN1dxanVEVk5Hdjg3bGxRR2NZSW40MU1EcVNn?oc=5",
+      "title": "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players",
       "body": "",
       "tag": "시장"
     },
     {
       "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5",
-      "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.22",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0tLM2ZHWTJ6STJrNTRqRUhqUEJTd0l3cG92UGFYQnM4aUFpek94dGI0OGw4SjByNUtoRVdhRmMtbmxVdTNhWU1pQndqYVJMaFVIcTA2dW9KV3hzSWxUUDJDOXZ4TGVsNmhENWViNmNEVXJieFhzRHJTU2wySkEtVC1tc3J2MUHSAYwBQVVfeXFMUEJ1WGNPT2lWUzlPOG5EU1RIREFvY01pWFloQm1lX0dtd3U3VlFwMXZOMEY4MWFhOGc5NWhncEtkRGw1eGNhX2RzTkpwemhWMDVyODNhZUxXUjR1VGpfTFo0WW0zT09Eelo1UmluLUM3TDMyb19KMThacUVkVF9EMkNhWnl3ejVMMi1zUjc?oc=5",
-      "title": "Finding Türkiye’s niche in chip industry | Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3ZsVVBrSTJqU2hELUxGVV80NFhTaF9JRzFHSHhTWXY5emFLYURjQkxuUkE5ZW5iMGJoSG1jdWV6REE4ekVKQXpUS1ZmWmpCX1RJR216NnNzYmtFRWJWQlZIcFBBRlVuTGZvNENtSFVEY2NwaGg2Z0wydWtad2xhd1ZZSjRLN0ZtM1pRY3hNTGVtNWo0WlV6bmdVVFlpMGkz?oc=5",
+      "title": "NAND Falls 8% After 23 Months as PC DRAM Hits Record",
       "body": "",
       "tag": "시장"
     },
@@ -241,9 +234,44 @@
       "tag": "시장"
     },
     {
+      "date": "12.03",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnk0Tmd6WTFSRFlpRWFOeVVvRXFlM1RINTZLVmJkTjlwYUVwZ0lGcGlDamROX1o2YWlCWE1aOWRqZU1iSjlZTlkyQlVXaUdXUXZ3Vi1CNE5pQlotZzlLRU9pSDNqQldERG1JUVQwSDBuUHZ6UEhKUzBVRUIyd3JFb3FzbGduU0dBenBpWk03TTJPdkpP?oc=5",
+      "title": "Global Semiconductor Outlook 2026–30",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "09.18",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRVFEY2kzRnBIQUZQcEFOSlhobHpSekdIX1Fham95VHB0cFJNNnhhY2l3ZkdtZ3B3WHBfNmZyV0szd0phS3FpdmJDcVQ2SWM4blplSFYzdDVmMmxPRC1aYlhxMmUxUFpMeGcyZTJlampyZTZsYXo1Q0M0TzFUNnNYX19ZZmhHUTVqWDFBUEdBT3ZJUTF0MnF2bDNsSVVvOHBtMkJNeUNMUC1qTWV3Q0FLZkQ5VE9WU0lMSElDUVBFbUxJdkdvTlI3eUx2a2pXNWhTQklXbmNMVnJ0RXE5R1E?oc=5",
+      "title": "The $2.3 trillion horizon: How AI is rewriting the semiconductor story",
+      "body": "",
+      "tag": "시장"
+    },
+    {
       "date": "12.23",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3FKUUsyZE5sWGZwM1VmMTljVFpXcWJrTU5YOWVUVG5MRk1kSENPUVNCd1hlbi1vSVY1bVJHekNlMjFzcmJPczhuOWsyZFczZ3FOdUVud0IxVU9DdGM0QkxkN0ZHZ29mZTM5cGpRVnp3cG9ReEk0RzJfaEFFT1VUbEJpOWFEQXdia2JXZFotaTlXdzAwU21BSNIBngFBVV95cUxPQmFrN2JaWTJWcXpuVGpWNGkzcWtDSGNTOFBUTnpzTGpncEdob2E3ZGNMc3B6NGxsYkVlVGtGd1VHTlFXcWhXa1NybUVHYkUxcnVtWC1iQWdFUHBIc2t0MldmVkhNWVRwTXNTNjhMQ19KVzZ5a0lJWXhwQzhIWm9KQnd6MWE1Q3JyWHc3d292MWhVSE9CVTFNakFmeDZBdw?oc=5",
-      "title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTQtU25ncmNlOXB3MHZDdG5FQzZyaWI0WjJwZEtkSUtERy1wZWpqcWZrZDJHUVRVMTBJc3NqR3lzcEN2YkpRYUt2QkhyQ3M2NnhmRGVXaTRjNzNqMHBxSUhoLVY3bzNwQy1abU9NWW4wTnVXS2cxZmJONU9yVzBBUmh1ME5EQUVhRFU3Q0NWQ1FWRFlMZzMwNXpGZHZrdXBNaWdpUVlreFlXVU41?oc=5",
+      "title": "Semiconductor valuations tumble below S&P 500 as Micron tops low P/E list (SMH)",
+      "body": "",
+      "tag": "경쟁"
+    },
+    {
+      "date": "12.22",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5",
+      "title": "Chinese semiconductor body calls for countermeasures against US action",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.22",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5",
+      "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
+      "body": "",
+      "tag": "시장"
+    },
+    {
+      "date": "12.22",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0tLM2ZHWTJ6STJrNTRqRUhqUEJTd0l3cG92UGFYQnM4aUFpek94dGI0OGw4SjByNUtoRVdhRmMtbmxVdTNhWU1pQndqYVJMaFVIcTA2dW9KV3hzSWxUUDJDOXZ4TGVsNmhENWViNmNEVXJieFhzRHJTU2wySkEtVC1tc3J2MUHSAYwBQVVfeXFMUEJ1WGNPT2lWUzlPOG5EU1RIREFvY01pWFloQm1lX0dtd3U3VlFwMXZOMEY4MWFhOGc5NWhncEtkRGw1eGNhX2RzTkpwemhWMDVyODNhZUxXUjR1VGpfTFo0WW0zT09Eelo1UmluLUM3TDMyb19KMThacUVkVF9EMkNhWnl3ejVMMi1zUjc?oc=5",
+      "title": "Finding Türkiye’s niche in chip industry | Daily Sabah",
       "body": "",
       "tag": "시장"
     },
@@ -323,35 +351,7 @@
       "title": "DRAM Has “a Much Healthier Supply-Demand Balance” Than NAND. That Favors Micron Over Sandisk",
       "body": "",
       "tag": "경쟁"
-    },
-    {
-      "date": "12.21",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwUzdrM1pfOGl0WEhLUTVLU05jenU5RWFQdnFfN3JDU3RHVWZFc2JpSFUzSUI4Q04xTUNESjVraXo0ek9OdUdlaENSUzYxUk8xVjRNNFhnT0ZPN3pHUy1GVHVJZWZpRThkLTBiMjdwWFlCdw?oc=5",
-      "title": "So Long, And Thanks For All The MIPs",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.21",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXQ2ZnNTRkJOU1hfY3pFZlBzeTZDME1PNUluWExYcDZ6MXBHVjJCM2x3UzVNN2IyUlFYS1dVRXNteXg4eDR0eGRWUmpWVC1IVVpZRXF3MWo0RHlBWExOS1ZiLTlqeWhWOWViLXU1TlB6TExPbnE3NXRuWS1DX3l6X0syOEtmeFE5clEwQWpPX2hrd1NGRzFrODZyNnhmRks1Q2dEckJHS3d6UQ?oc=5",
-      "title": "Swiss semiconductor company picks DFW for new headquarters",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.18",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUFyTjVrenk4Mjl3bVRwbTlnRkxkMTNyQnlhR285cXVSUXZaa051Wk9TWml1VmFEMFdRdHVha3gyU3YwbEVzZE9FRXRIWVJQZlRZbmlIUmUxTmhmVG05Zl9PSEZzcTEyT1B3RDdkdmV4bEgxUVpvTjNFazZPcDR1SFZIOENPQzRYeWlqNmg1TUl6cVRyS1RMXzIzaC1Kczg?oc=5",
-      "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-      "body": "",
-      "tag": "시장"
-    },
-    {
-      "date": "12.17",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
-      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
-      "body": "",
-      "tag": "시장"
     }
   ],
-  "updatedAt": "2026-12-25T01:06:27.664Z"
+  "updatedAt": "2026-12-26T00:57:34.564Z"
 }
